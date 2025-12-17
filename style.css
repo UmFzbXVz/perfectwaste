@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #000;
+  color: #fff;
+  min-height: 100vh;
+}
+
+.app {
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  padding-top: 2rem;
+}
+
+.input-wrapper {
+  position: relative;
+  margin-bottom: 3rem;
+}
+
+#address-search {
+  width: 100%;
+  padding: 1.3rem 1.6rem;
+  font-size: 1.35rem;
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 16px;
+  color: #fff;
+}
+
+#address-search:focus {
+  outline: none;
+  border-color: #555;
+}
+
+#autocomplete-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #111;
+  border-radius: 16px;
+  margin-top: 8px;
+  max-height: 50vh;
+  overflow-y: auto;
+  z-index: 10;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+.autocomplete-item {
+  padding: 1.1rem 1.6rem;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+.autocomplete-item:hover {
+  background: #1a1a1a;
+}
+
+h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.hint {
+  text-align: center;
+  color: #888;
+  font-size: 1.05rem;
+  margin-bottom: 2rem;
+}
+
+.hidden {
+  display: none;
+}
+
+.address-header {
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 3rem;
+  padding: 0 1rem;
+}
+
+.pickup-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.pickup-item {
+  background: linear-gradient(180deg, #121212, #0e0e0e);
+  border-radius: 18px;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  align-items: center;
+  gap: 1.8rem;
+  box-shadow:
+    0 6px 20px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.pickup-date-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 160px;
+}
+
+.pickup-date {
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.days-remaining {
+  font-size: 1rem;
+  color: #aaa;
+  margin-top: 0.3rem;
+}
+
+.pickup-icons {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 64px);
+  grid-auto-rows: 64px;
+  gap: 0.6rem;
+  justify-content: end;
+  justify-items: end;
+  align-content: center;
+  justify-self: end;
+  width: 100%;
+}
+
+.pickup-icons img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  padding: -1rem;
+}
+

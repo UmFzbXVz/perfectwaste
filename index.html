@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hvornår kommer skraldemanden?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <main class="search-view">
+      <div class="input-wrapper">
+        <input type="text" id="address-search" placeholder="Søg f.eks. Vejnavn 52…" autocomplete="off">
+        <div id="autocomplete-list"></div>
+      </div>
+    </main>
+    <main class="result-view hidden" id="result-view">
+      <div class="address-header" id="address-header"></div>
+      <div class="pickup-list" id="pickup-list"></div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
